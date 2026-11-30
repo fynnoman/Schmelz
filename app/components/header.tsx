@@ -31,13 +31,13 @@ export function Header() {
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto max-w-[1360px] px-6 md:px-10 flex items-center justify-between py-5">
+      <div className="mx-auto max-w-[1360px] px-5 md:px-10 flex items-center justify-between py-4 md:py-5 gap-4">
         <Link
           href="/"
-          className="flex items-baseline gap-3 text-ink"
+          className="flex items-baseline gap-2 md:gap-3 text-ink min-w-0"
           aria-label="Zur Startseite"
         >
-          <span className="font-display text-2xl md:text-[1.75rem] leading-none">
+          <span className="font-display text-xl md:text-[1.75rem] leading-none whitespace-nowrap">
             SG Schmelz
           </span>
           <span className="hidden md:inline text-[11px] uppercase tracking-[0.22em] text-muted">
@@ -58,21 +58,26 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link href="/mitgliedschaft" className="hidden md:inline btn-primary text-[0.9rem] py-2.5 px-4">
-            Probetraining
-          </Link>
+          <div className="hidden lg:block">
+            <Link
+              href="/mitgliedschaft"
+              className="btn-primary text-[0.9rem] py-2.5 px-4"
+            >
+              Probetraining
+            </Link>
+          </div>
           <button
-            aria-label="Menü öffnen"
+            aria-label={open ? "Menü schließen" : "Menü öffnen"}
             onClick={() => setOpen(!open)}
-            className="lg:hidden h-10 w-10 flex flex-col items-center justify-center gap-[6px]"
+            className="lg:hidden h-11 w-11 -mr-2 flex flex-col items-center justify-center gap-[6px] shrink-0"
           >
             <span
-              className={`h-[1.5px] w-5 bg-ink transition-transform ${
+              className={`h-[1.5px] w-6 bg-ink transition-transform ${
                 open ? "translate-y-[3.75px] rotate-45" : ""
               }`}
             />
             <span
-              className={`h-[1.5px] w-5 bg-ink transition-transform ${
+              className={`h-[1.5px] w-6 bg-ink transition-transform ${
                 open ? "-translate-y-[3.75px] -rotate-45" : ""
               }`}
             />
@@ -82,13 +87,13 @@ export function Header() {
 
       {open && (
         <div className="lg:hidden border-t border-line bg-cream">
-          <div className="mx-auto max-w-[1360px] px-6 py-6 flex flex-col gap-4">
+          <div className="mx-auto max-w-[1360px] px-5 py-6 flex flex-col gap-3.5">
             {NAV.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="font-display text-2xl text-ink"
+                className="font-display text-3xl text-ink leading-none"
               >
                 {item.label}
               </Link>
@@ -96,10 +101,14 @@ export function Header() {
             <Link
               href="/mitgliedschaft"
               onClick={() => setOpen(false)}
-              className="btn-primary mt-3 self-start"
+              className="btn-primary mt-4 self-start"
             >
               Kostenloses Probetraining
             </Link>
+            <div className="mt-6 pt-6 border-t border-line/80 flex flex-col gap-1 text-sm text-ink/70">
+              <a href="tel:06887888666" className="font-medium text-ink">06887 888666</a>
+              <a href="mailto:sg-schmelz@t-online.de" className="text-ink/70">sg-schmelz@t-online.de</a>
+            </div>
           </div>
         </div>
       )}

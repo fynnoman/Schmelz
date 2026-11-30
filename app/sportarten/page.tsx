@@ -9,15 +9,15 @@ export default function Sportarten() {
 
   return (
     <>
-      <section className="pt-28 pb-14 md:pt-40 md:pb-20">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 grid gap-10 md:grid-cols-12 items-end">
+      <section className="pt-24 pb-10 md:pt-40 md:pb-20">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 grid gap-8 md:gap-10 md:grid-cols-12 items-end">
           <div className="md:col-span-7">
             <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Sportangebote</p>
-            <h1 className="mt-5 font-display text-[clamp(3rem,7vw,6.5rem)] leading-[0.95] tracking-[-0.02em] text-ink">
+            <h1 className="mt-5 font-display text-[clamp(2.5rem,11vw,6.5rem)] leading-[0.95] tracking-[-0.02em] text-ink">
               Acht Wege, bei der SG Schmelz <span className="italic text-ocker-deep">anzufangen</span>.
             </h1>
           </div>
-          <div className="md:col-span-5 text-ink/80 leading-[1.75] text-lg">
+          <div className="md:col-span-5 text-ink/80 text-base md:text-lg leading-[1.7] md:leading-[1.75]">
             <p>
               Jede Abteilung hat ihren eigenen Charakter, ihre Trainerinnen und Trainer, und ihre eingespielten Gruppen. Finde heraus, welche Disziplin zu dir passt, und komm zum Probetraining vorbei.
             </p>
@@ -33,7 +33,7 @@ export default function Sportarten() {
       </section>
 
       <section className="pb-24 md:pb-32">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10">
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {SPORTS.map((sport, i) => (
               <SportCard key={sport.slug} sport={sport} index={i} />
@@ -42,10 +42,10 @@ export default function Sportarten() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-paper">
-        <div className="mx-auto max-w-[1100px] px-6 md:px-10 text-center">
+      <section className="py-14 md:py-28 bg-paper">
+        <div className="mx-auto max-w-[1100px] px-5 md:px-10 text-center">
           <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Nicht sicher?</p>
-          <h2 className="mt-6 font-display text-4xl md:text-5xl leading-[1.05] text-ink">
+          <h2 className="mt-6 font-display text-3xl md:text-5xl leading-[1.05] text-ink">
             Wir helfen bei der Wahl.
           </h2>
           <p className="mt-6 max-w-xl mx-auto text-ink/70 leading-[1.75]">

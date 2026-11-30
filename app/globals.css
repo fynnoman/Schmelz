@@ -35,13 +35,18 @@ html {
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  overflow-x: hidden;
 }
 
 body {
   background: var(--cream);
   color: var(--ink);
   font-family: var(--font-sans);
+  overflow-x: hidden;
+  min-width: 0;
 }
+
+img, svg, video { max-width: 100%; }
 
 ::selection {
   background: var(--ink);
@@ -75,13 +80,17 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  padding: 0.95rem 1.6rem;
+  padding: 0.85rem 1.3rem;
   background: var(--ink);
   color: var(--paper);
   border-radius: 999px;
   font-weight: 500;
   letter-spacing: 0.01em;
+  font-size: 0.95rem;
   transition: background 0.2s ease, transform 0.2s ease;
+}
+@media (min-width: 768px) {
+  .btn-primary { padding: 0.95rem 1.6rem; font-size: 1rem; }
 }
 .btn-primary:hover {
   background: var(--ocker-deep);
@@ -91,13 +100,17 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  padding: 0.95rem 1.6rem;
+  padding: 0.85rem 1.3rem;
   border: 1px solid var(--ink);
   color: var(--ink);
   border-radius: 999px;
   font-weight: 500;
   letter-spacing: 0.01em;
+  font-size: 0.95rem;
   transition: all 0.2s ease;
+}
+@media (min-width: 768px) {
+  .btn-ghost { padding: 0.95rem 1.6rem; font-size: 1rem; }
 }
 .btn-ghost:hover {
   background: var(--ink);

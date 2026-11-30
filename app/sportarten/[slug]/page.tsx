@@ -31,26 +31,26 @@ export default async function SportDetail({ params }: Props) {
   return (
     <>
       <section className="pt-24 md:pt-32">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10">
           <nav className="text-sm text-muted mb-10">
             <Link href="/sportarten" className="link-underline">Sportarten</Link>
             <span className="mx-2">·</span>
             <span className="text-ink">{sport.name}</span>
           </nav>
 
-          <div className="grid gap-12 md:grid-cols-12 items-end">
+          <div className="grid gap-10 md:gap-12 md:grid-cols-12 items-end">
             <div className="md:col-span-7">
               <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">
                 Abteilung · {sport.category}
               </p>
-              <h1 className="mt-5 font-display text-[clamp(3rem,7vw,6rem)] leading-[0.95] tracking-[-0.02em] text-ink">
+              <h1 className="mt-5 font-display text-[clamp(2.5rem,11vw,6rem)] leading-[0.95] tracking-[-0.02em] text-ink">
                 {sport.name}
               </h1>
-              <p className="mt-6 text-2xl md:text-3xl italic text-ocker-deep font-display">
+              <p className="mt-5 md:mt-6 text-xl md:text-3xl italic text-ocker-deep font-display">
                 {sport.tagline}
               </p>
             </div>
-            <div className="md:col-span-5 text-ink/80 leading-[1.75] text-lg">
+            <div className="md:col-span-5 text-ink/80 text-base md:text-lg leading-[1.7] md:leading-[1.75]">
               <p>{sport.description}</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link href="/mitgliedschaft" className="btn-primary">Probetraining</Link>
@@ -65,9 +65,9 @@ export default async function SportDetail({ params }: Props) {
         </div>
       </section>
 
-      <section className="py-14 md:py-20">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10">
-          <div className="relative aspect-[21/10] md:aspect-[21/9] overflow-hidden rounded-[6px]">
+      <section className="py-10 md:py-20">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10">
+          <div className="relative aspect-[4/3] md:aspect-[21/9] overflow-hidden rounded-[6px]">
             <Image
               src={sport.image}
               alt={sport.imageAlt}
@@ -80,18 +80,18 @@ export default async function SportDetail({ params }: Props) {
         </div>
       </section>
 
-      <section className="pb-24 md:pb-32">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 grid gap-16 md:grid-cols-12">
+      <section className="pb-16 md:pb-32">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 grid gap-10 md:gap-16 md:grid-cols-12">
           <div className="md:col-span-7">
             <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Im Training</p>
-            <h2 className="mt-5 font-display text-4xl md:text-5xl text-ink leading-[1.05]">
+            <h2 className="mt-5 font-display text-3xl md:text-5xl text-ink leading-[1.05]">
               Was dich erwartet.
             </h2>
-            <ul className="mt-10 divide-y divide-line border-y border-line">
+            <ul className="mt-8 md:mt-10 divide-y divide-line border-y border-line">
               {sport.details.map((d, i) => (
-                <li key={d} className="flex items-baseline gap-6 py-5">
-                  <span className="text-muted text-sm w-6 tabular-nums">0{i + 1}</span>
-                  <span className="text-ink text-lg leading-[1.6]">{d}</span>
+                <li key={d} className="flex items-baseline gap-4 md:gap-6 py-4 md:py-5">
+                  <span className="text-muted text-xs md:text-sm w-6 tabular-nums shrink-0">0{i + 1}</span>
+                  <span className="text-ink text-base md:text-lg leading-[1.55] md:leading-[1.6]">{d}</span>
                 </li>
               ))}
             </ul>
@@ -146,20 +146,20 @@ export default async function SportDetail({ params }: Props) {
       </section>
 
       <nav className="border-t border-line bg-paper">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 py-8 flex justify-between items-center">
-          <Link href={`/sportarten/${prev.slug}`} className="group flex items-center gap-4 text-ink">
-            <span className="text-xl transition-transform group-hover:-translate-x-1">←</span>
-            <span>
-              <span className="block text-[11px] uppercase tracking-[0.22em] text-muted">Vorherige Abteilung</span>
-              <span className="block font-display text-xl mt-1">{prev.name}</span>
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 py-6 md:py-8 flex justify-between items-center gap-4">
+          <Link href={`/sportarten/${prev.slug}`} className="group flex items-center gap-3 md:gap-4 text-ink min-w-0 flex-1">
+            <span className="text-xl transition-transform group-hover:-translate-x-1 shrink-0">←</span>
+            <span className="min-w-0">
+              <span className="block text-[10px] md:text-[11px] uppercase tracking-[0.2em] md:tracking-[0.22em] text-muted">Vorher</span>
+              <span className="block font-display text-base md:text-xl mt-1 truncate">{prev.name}</span>
             </span>
           </Link>
-          <Link href={`/sportarten/${next.slug}`} className="group flex items-center gap-4 text-ink text-right">
-            <span>
-              <span className="block text-[11px] uppercase tracking-[0.22em] text-muted">Nächste Abteilung</span>
-              <span className="block font-display text-xl mt-1">{next.name}</span>
+          <Link href={`/sportarten/${next.slug}`} className="group flex items-center gap-3 md:gap-4 text-ink text-right min-w-0 flex-1 justify-end">
+            <span className="min-w-0">
+              <span className="block text-[10px] md:text-[11px] uppercase tracking-[0.2em] md:tracking-[0.22em] text-muted">Nächste</span>
+              <span className="block font-display text-base md:text-xl mt-1 truncate">{next.name}</span>
             </span>
-            <span className="text-xl transition-transform group-hover:translate-x-1">→</span>
+            <span className="text-xl transition-transform group-hover:translate-x-1 shrink-0">→</span>
           </Link>
         </div>
       </nav>

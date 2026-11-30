@@ -7,15 +7,15 @@ export const metadata = { title: "Veranstaltungen" };
 export default function Veranstaltungen() {
   return (
     <>
-      <section className="pt-28 pb-16 md:pt-40 md:pb-24">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 grid gap-10 md:grid-cols-12 items-end">
+      <section className="pt-24 pb-10 md:pt-40 md:pb-24">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 grid gap-8 md:gap-10 md:grid-cols-12 items-end">
           <div className="md:col-span-7">
             <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Veranstaltungen</p>
-            <h1 className="mt-5 font-display text-[clamp(3rem,7vw,6.5rem)] leading-[0.95] tracking-[-0.02em] text-ink">
+            <h1 className="mt-5 font-display text-[clamp(2.5rem,11vw,6.5rem)] leading-[0.95] tracking-[-0.02em] text-ink">
               Momente aus <span className="italic text-ocker-deep">unserem Verein</span>.
             </h1>
           </div>
-          <div className="md:col-span-5 text-ink/80 leading-[1.75] text-lg">
+          <div className="md:col-span-5 text-ink/80 text-base md:text-lg leading-[1.7] md:leading-[1.75]">
             <p>
               Turniere, Vorführungen, Vereinsfeste. Was im Training beginnt, findet im Vereinsleben seinen Rahmen. Hier sammeln wir Berichte und Rückblicke aus unseren Abteilungen.
             </p>
@@ -24,11 +24,11 @@ export default function Veranstaltungen() {
       </section>
 
       <section className="pb-24 md:pb-32">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 space-y-16">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 space-y-16">
           {EVENTS.map((e, i) => (
-            <article key={e.title} className="grid gap-10 md:grid-cols-12 items-center">
+            <article key={e.title} className="grid gap-8 md:gap-10 md:grid-cols-12 items-center">
               <div className={`md:col-span-7 ${i % 2 ? "md:order-2" : ""}`}>
-                <div className="relative aspect-[16/10] overflow-hidden rounded-[6px]">
+                <div className="relative aspect-[4/3] md:aspect-[16/10] overflow-hidden rounded-[6px]">
                   <Image
                     src={e.image}
                     alt={e.title}
@@ -44,7 +44,7 @@ export default function Veranstaltungen() {
                   <span className="inline-block h-[1px] w-6 bg-ink/40" />
                   <span>{e.place}</span>
                 </div>
-                <h2 className="mt-4 font-display text-4xl md:text-5xl text-ink leading-[1.05]">{e.title}</h2>
+                <h2 className="mt-4 font-display text-3xl md:text-5xl text-ink leading-[1.05]">{e.title}</h2>
                 <p className="mt-6 text-ink/70 leading-[1.75]">{e.body}</p>
               </div>
             </article>
@@ -52,10 +52,10 @@ export default function Veranstaltungen() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-paper">
-        <div className="mx-auto max-w-[1100px] px-6 md:px-10 text-center">
+      <section className="py-14 md:py-28 bg-paper">
+        <div className="mx-auto max-w-[1100px] px-5 md:px-10 text-center">
           <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Mitmachen</p>
-          <h2 className="mt-6 font-display text-4xl md:text-5xl text-ink leading-[1.05]">
+          <h2 className="mt-6 font-display text-3xl md:text-5xl text-ink leading-[1.05]">
             Nächste Veranstaltung erleben.
           </h2>
           <p className="mt-6 max-w-xl mx-auto text-ink/70 leading-[1.75]">

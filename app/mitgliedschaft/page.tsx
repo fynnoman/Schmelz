@@ -24,15 +24,15 @@ const STEPS = [
 export default function Mitgliedschaft() {
   return (
     <>
-      <section className="pt-28 pb-16 md:pt-40 md:pb-24">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 grid gap-10 md:grid-cols-12 items-end">
+      <section className="pt-24 pb-10 md:pt-40 md:pb-24">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 grid gap-8 md:gap-10 md:grid-cols-12 items-end">
           <div className="md:col-span-7">
             <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Mitgliedschaft</p>
-            <h1 className="mt-5 font-display text-[clamp(3rem,7vw,6.5rem)] leading-[0.95] tracking-[-0.02em] text-ink">
+            <h1 className="mt-5 font-display text-[clamp(2.5rem,11vw,6.5rem)] leading-[0.95] tracking-[-0.02em] text-ink">
               Ein Beitrag. <span className="italic text-ocker-deep">Acht Sportarten.</span>
             </h1>
           </div>
-          <div className="md:col-span-5 text-ink/80 leading-[1.75] text-lg">
+          <div className="md:col-span-5 text-ink/80 text-base md:text-lg leading-[1.7] md:leading-[1.75]">
             <p>
               Mit einer Mitgliedschaft in der Sportgemeinschaft Schmelz nutzt du alle Angebote unserer Abteilungen. Besondere Konditionen gibt es für Familien.
             </p>
@@ -41,7 +41,7 @@ export default function Mitgliedschaft() {
       </section>
 
       <section className="pb-24 md:pb-32">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 grid gap-5 md:grid-cols-3">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 grid gap-5 md:grid-cols-3">
           {STEPS.map((s) => (
             <div key={s.step} className="bg-paper border border-line rounded-[6px] p-8 md:p-10">
               <span className="font-display italic text-ocker-deep text-xl">{s.step}</span>
@@ -52,11 +52,11 @@ export default function Mitgliedschaft() {
         </div>
       </section>
 
-      <section className="py-24 md:py-32 bg-paper">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 grid gap-12 md:grid-cols-12 items-start">
+      <section className="py-16 md:py-32 bg-paper">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 grid gap-10 md:gap-12 md:grid-cols-12 items-start">
           <div className="md:col-span-4">
             <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Dein Vorteil</p>
-            <h2 className="mt-5 font-display text-4xl md:text-5xl text-ink leading-[1.05]">
+            <h2 className="mt-5 font-display text-3xl md:text-5xl text-ink leading-[1.05]">
               Warum SG Schmelz.
             </h2>
           </div>
@@ -72,11 +72,11 @@ export default function Mitgliedschaft() {
         </div>
       </section>
 
-      <section className="py-24 md:py-32">
-        <div className="mx-auto max-w-[1360px] px-6 md:px-10 grid gap-12 md:grid-cols-12 items-end">
+      <section className="py-16 md:py-32">
+        <div className="mx-auto max-w-[1360px] px-5 md:px-10 grid gap-10 md:gap-12 md:grid-cols-12 items-end">
           <div className="md:col-span-7">
             <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Mitgliedsbeiträge</p>
-            <h2 className="mt-5 font-display text-4xl md:text-5xl text-ink leading-[1.05]">
+            <h2 className="mt-5 font-display text-3xl md:text-5xl text-ink leading-[1.05]">
               Aktuelle Konditionen auf Anfrage.
             </h2>
             <p className="mt-6 text-ink/70 leading-[1.75] max-w-xl">
@@ -99,10 +99,10 @@ export default function Mitgliedschaft() {
         </div>
       </section>
 
-      <section className="py-24 md:py-32 bg-cream">
-        <div className="mx-auto max-w-[1100px] px-6 md:px-10 text-center">
+      <section className="py-16 md:py-32 bg-cream">
+        <div className="mx-auto max-w-[1100px] px-5 md:px-10 text-center">
           <p className="text-[11px] uppercase tracking-[0.28em] text-ocker-deep">Nächster Schritt</p>
-          <h2 className="mt-6 font-display text-[clamp(2.5rem,6vw,5rem)] leading-[1] text-ink">
+          <h2 className="mt-6 font-display text-[clamp(2.25rem,10vw,5rem)] leading-[1] text-ink">
             Komm zum <span className="italic text-ocker-deep">Probetraining</span>.
           </h2>
           <div className="mt-10 flex flex-wrap justify-center gap-3">
